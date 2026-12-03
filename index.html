@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donor Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Blood Donor Finder</h1>
+    <p>Search donors by blood group and location</p>
+  </header>
+
+  <p class="notice">Class demonstration with made-up data. Not for real emergencies.</p>
+
+  <main>
+    <section class="panel">
+      <h2>Find a Donor</h2>
+      <div class="filters">
+        <label>Blood group
+          <select id="searchGroup">
+            <option value="">All groups</option>
+          </select>
+        </label>
+        <label>Location
+          <input type="text" id="searchLocation" placeholder="e.g. Kathmandu">
+        </label>
+        <button type="button" id="clearBtn" class="secondary">Clear</button>
+      </div>
+      <p id="resultCount" aria-live="polite"></p>
+      <div id="donorList" class="cards"></div>
+      <p id="noResult" hidden>No donor matches your search.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Register a Donor</h2>
+      <p>Use made-up names and numbers only.</p>
+      <form id="donorForm" novalidate>
+        <label>Full name
+          <input type="text" id="name">
+          <span class="error" id="nameError"></span>
+        </label>
+        <label>Blood group
+          <select id="group">
+            <option value="">Select a group</option>
+          </select>
+          <span class="error" id="groupError"></span>
+        </label>
+        <label>Location
+          <input type="text" id="location">
+          <span class="error" id="locationError"></span>
+        </label>
+        <label>Contact number
+          <input type="tel" id="phone" maxlength="10" placeholder="10 digits, starting with 9">
+          <span class="error" id="phoneError"></span>
+        </label>
+        <label>Availability
+          <select id="available">
+            <option value="yes">Available</option>
+            <option value="no">Not available</option>
+          </select>
+        </label>
+        <button type="submit">Register Donor</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Built with HTML, CSS and JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>

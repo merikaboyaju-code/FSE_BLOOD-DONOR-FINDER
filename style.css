@@ -1,0 +1,156 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f4f4;
+  color: #222;
+  line-height: 1.5;
+}
+
+header {
+  background: #b3202a;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.notice {
+  background: #fff3cd;
+  text-align: center;
+  padding: 8px 16px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #b3202a;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button {
+  background: #b3202a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 11px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button.secondary {
+  background: #555;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.filters label,
+.filters button {
+  margin-bottom: 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-top: 5px solid #b3202a;
+  border-radius: 8px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+
+.blood {
+  font-size: 28px;
+  font-weight: bold;
+  color: #b3202a;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.status.yes {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.no {
+  background: #e2e3e5;
+  color: #383d41;
+}
+
+.error {
+  display: block;
+  color: #b3202a;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #666;
+}
+
+/* Phone screens */
+@media (max-width: 600px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}
